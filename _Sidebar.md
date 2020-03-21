@@ -1,4 +1,4 @@
-[**Home**](Home)
+[**Spin Wiki**](Home)
 
 - **Documentation**
   + [Types](Types)
