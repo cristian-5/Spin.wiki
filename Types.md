@@ -1,52 +1,47 @@
-Spin has a set of native types like other languages.
+Spin has a set of native types like other languages.\
 Those types are actually virtual classes that
 contain methods and properties.
 
 ### Native Integer types
 
-|          Type | Size     | Description      |
-|--------------:|----------|:----------------:|
-|      **Byte** |  1 Byte  | Unsigned Integer |
-|   **Integer** |  8 Bytes | Signed Integer   |
+You can use them in mathematical or bitwise expressions.
 
-### Types internally seen as Integers
++ Byte
++ Integer
 
-|          Type | Size     | Description      |
-|--------------:|----------|:----------------:|
-|      **Bool** |  1 Byte  | Bool Value       |
-| **Character** |  1 Byte  | Character        |
+### Logic Expression Types
+
+The `Bool` type responds to logical operators.
+
++ Bool
 
 ### Real Number Types
 
-|          Type | Size     | Description      |
-|--------------:|----------|:----------------:|
-|      **Real** |  8 Bytes | Real Number      |
-| **Imaginary** |  8 Bytes | Imaginary Number |
+You can use them in mathematical expressions.
+
++ Real
++ Imaginary
 
 ### Complex Type
 
-Every `Complex` Number ins Spin is made of a Real part and
-an Imaginary one.
+Every `Complex` Number ins Spin is made of\
+a Real part and an Imaginary one.
 
-|          Type | Size     | Description      |
-|--------------:|----------|:----------------:|
-|   **Complex** | 16 Bytes | Complex Number   |
++ Complex
 
-### String Type
+### Characters and Strings
 
-Every `String` in Spin is a dynamic array of
-characters and contains methods and properties as
+Every `String` in Spin is a dynamic array of\
+characters and contains methods and properties as\
 well as attributes meant for string manipulation.
 
-|          Type | Size     | Description      |
-|--------------:|----------|:----------------:|
-|    **String** | **N**    | ASCII String     |
++ **Character**
++ **String**
 
 ### Quantum Types
 
-Quantum types include Vectors, Matrices and QBits.
+Quantum types include Vectors, Matrices and Qubits.
 
-|          Type | Size     | Description      |
-|--------------:|----------|:----------------:|
-|    **Vector** | **16N**  | Complex Vector   |
-|    **Matrix** | **16NN** | Complex Matrix   |
++ **Vector**
++ **Matrix**
++ **Qubit**
