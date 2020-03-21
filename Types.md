@@ -6,7 +6,7 @@ contain methods and properties.
 
 You can use them in mathematical or bitwise expressions.
 
-+ Byte
++ [Byte](Byte)
 + Integer
 
 ### Logic Expression Types
