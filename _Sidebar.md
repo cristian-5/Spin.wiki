@@ -1,3 +1,5 @@
-[Home](Home)
-1. [Elenco 1](E1.md)
-1. [Elenco 2](E2.md)
+### [Home](Home)
+
+- **Documentation**
+  + [Types](Types)
+  + [Operators](Operators)
