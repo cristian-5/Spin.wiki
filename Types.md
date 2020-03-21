@@ -35,13 +35,13 @@ Every `String` in Spin is a dynamic array of\
 characters and contains methods and properties as\
 well as attributes meant for string manipulation.
 
-+ **Character**
-+ **String**
++ Character
++ String
 
 ### Quantum Types
 
 Quantum types include Vectors, Matrices and Qubits.
 
-+ **Vector**
-+ **Matrix**
-+ **Qubit**
++ Vector
++ Matrix
++ Qubit
